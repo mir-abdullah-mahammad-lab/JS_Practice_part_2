@@ -18,7 +18,7 @@ function findshortestName(a){
     // console.log(arrALL)
 
     const indeoflowest = arrALL.indexOf(value);
-    console.log('lowest',indeoflowest);
+    // console.log('lowest',indeoflowest);
     const namelowest = arrALL[indeoflowest-1];
     return namelowest;
 }
