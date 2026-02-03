@@ -1,4 +1,6 @@
 js-problems-part2-practice-tasks
+
+
 Task -1:
 Find the lowest number in the array below.
 const heights2 = [167, 190, 120, 165, 137];
@@ -29,6 +31,8 @@ Input
         { model: "PhoneE", brand: "Iphone", price: 105000 },
         { model: "PhoneF", brand: "HTC", price: 48000 },
     ];
+
+    
 Task -5: 
 For each employee their current salary is calculated by multiplying yearly increment with experience then adding the result to the starting salary. Now calculate is the total salary has to be provided by the company in a month.
 
